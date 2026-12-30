@@ -17,7 +17,7 @@ Applied AI engineer in Kolkata, building production LLM systems: retrieval (RAG)
 | [Audio deepfake detection](https://github.com/ArkaRay2001/aasist-audio-deepfake-detection) | AASIST (spectro-temporal graph attention) trained on ASVspoof 2019 LA, with a write-up comparing three anti-spoofing papers |
 
 ### Stack
-Python · PyTorch · MONAI · LLMs (Qwen, Mistral, DeepSeek-R1) · Ollama · React · Node/Express · SQL
+Python · PyTorch · LLMs (Qwen, Mistral, DeepSeek-R1) · Ollama · React · Node/Express · SQL
 
 ### Education
 MCA, University of Calcutta (2023–2025) · BSc Computer Science, Vivekananda College (2020–2023)
